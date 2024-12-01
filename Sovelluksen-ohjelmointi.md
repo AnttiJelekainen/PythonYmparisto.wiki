@@ -31,4 +31,4 @@ Seuraavassa taulukossa on joitakin sivustoja ja repositorioita, joista löytyy t
 | Linkki | Sisältö |
 |---|---|
 https://riverbankcomputing.com/software/pyqt/ | PyQt:n viralliset sivut
-https://github.com/MikaVainio/hirvigui | Harjoitus, jossa metsästysseuralle rakennettiin PyQt-sovellus ja tietokantayhteydet
+https://github.com/MikaVainio/hirvigui/wiki | Harjoitus, jossa metsästysseuralle rakennettiin PyQt-sovellus ja tietokantayhteydet
