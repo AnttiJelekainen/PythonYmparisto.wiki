@@ -14,6 +14,9 @@ identityCheck2.py | Henkilötunnusten tarkistus ja iän laskenta
 sound.py | Sovelluksen äänet
 dataBase.py | Tietokantayhteydet
 
+Kirjastojen ja moduulien riippuvuudet ilmenevät seuraavasta kaaviosta. Vihreä väri tarkoittaa valmista kirjastoa. Sininen on itse koodattu moduuli ja 
+violetti on QtDesignerilla luotu käyttöliittymätiedosto.
+
 ![Kirjastojen ja moduulien riippuvuudet](https://github.com/AnttiJelekainen/PythonYmparisto/blob/dev-code128b/Docs/Pictures/Riippuvuudet.drawio.png)
 
 ## Tarvittavat kirjastot
