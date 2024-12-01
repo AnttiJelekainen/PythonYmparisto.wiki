@@ -20,6 +20,15 @@ violetti on QtDesignerilla luotu käyttöliittymätiedosto.
 ![Kirjastojen ja moduulien riippuvuudet](https://github.com/AnttiJelekainen/PythonYmparisto/blob/dev-code128b/Docs/Pictures/Riippuvuudet.drawio.png)
 
 ## Tarvittavat kirjastot
-Sovellus käyttää sekä Pythonin sisäisiä kirjastoja, että erikseen ladattavia ulkoisia kirjastoja. Tärkeimmät ulkoiset kirjastot ovat `PyQt6`
+Sovellus käyttää sekä Pythonin sisäisiä kirjastoja, että erikseen ladattavia ulkoisia kirjastoja. Tärkeimmät ulkoiset kirjastot ovat `PyQt6` käyttöliittymään ja `psycopg2` tietokantayhteyksiin.
 
 > :reminder_ribbon: Muista aina kun lisäät ulkoisen kirjaston `pip install` -komennolla. Päivitä myös `requirements.txt` tiedosto komennolla `pip freeze > requirements.txt`
+
+# Dokumentaatio ja muut lähteet
+
+Seuraavassa taulukossa on joitakin sivustoja ja repositorioita, joista löytyy tietoa käytettävistä työkaluista
+
+| Linkki | Sisältö |
+|---|---|
+https://riverbankcomputing.com/software/pyqt/ | PyQt:n viralliset sivut
+https://github.com/MikaVainio/hirvigui | Harjoitus, jossa metsästysseuralle rakennettiin PyQt-sovellus ja tietokantayhteydet
